@@ -5,14 +5,17 @@ using namespace std;
 int main() {
 	setlocale(0, "");
 	int num;
-	bool z = 1;
-	int count;
+	int z = 1;
 	int scale;
 	int variant;
 	char texture;
 	int i = 0;
 	int b = 0;
-	cout << "[+]Программа - 'Геометрические фигуры'" << endl << "[1]Линия" << endl << "[2]Квадрат" << endl << "[3]Прямоугольник" << endl << "[4]Треугольник" << endl << "[5]Решётка" << endl << "[6]Крестик" << endl << "[7]Плюс" << endl << "[8]Ромб" << endl << "[9]Змейка" << endl;
+	cout 
+		<< "Программа - Геометрические фигуры\n" << endl << "[1]Линия" << endl << "[2]Квадрат" << endl 
+		<< "[3]Прямоугольник" << endl << "[4]Треугольник" << endl << "[5]Решётка" << endl 
+		<< "[6]Крестик" << endl << "[7]Плюс" << endl << "[8]Ромб" << endl << "[9]Змейка" << endl;
+	
 	cout << "[+]Выберите фигуру: " << endl;
 	cin >> num;
 	while (num < 1 or num > 9) {
@@ -346,7 +349,7 @@ int main() {
 		system("cls");
 		for (int i = 1; i <= x; i++) {
 			for (int j = 1; j <= x; j++) {
-				if (j == x/2 + 2 - i || j == x/2 + i || i > x/2 and j == i - x/2 || i > x/2 and j == x - i + x/2 + 1) {
+				if (j == x / 2 + 2 - i || j == x / 2 + i || i > x / 2 and j == i - x / 2 || i > x / 2 and j == x - i + x / 2 + 1) {
 					cout << texture << " ";
 				}
 				else {
@@ -386,10 +389,10 @@ int main() {
 					cout << ". ";
 				}
 			}
-			if (z == 1 and i%2 == 0) {
+			if (z == 1 and i % 2 == 0) {
 				z = 0;
 			}
-			else if (z == 0 and i%2 == 0){
+			else if (z == 0 and i % 2 == 0) {
 				z = 1;
 			}
 			cout << endl;
